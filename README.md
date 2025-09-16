@@ -1,6 +1,6 @@
 ## SLAM
 
-Simple Monocular SLAM using OpenCV.
+Simple Monocular SLAM using OpenCV and OpenCV Contrib.
 
 ### Description
 
@@ -15,8 +15,10 @@ from the pictures made with a single camera, which moves inside some environment
 ### Contribution
 
 The dataset and formulation were prepared by [YSDA](https://dataschool.yandex.com/) faculty,
-with support of [GeoCV](https://geocv.com), and Alexander Velizhnev (a member of IBM Research Center
-in Zurich).
+with support of Timur Ibadov and Ivan Malin (from [GeoCV](https://geocv.com)),
+and Alexander Velizhnev (a member of IBM Research Center in Zurich, velizhev@gmail.com).
+
+Used data from [TU Munich RGB-D SLAM Dataset](https://cvg.cit.tum.de/data/datasets/rgbd-dataset).
 
 ### Task
 
